@@ -1,0 +1,2 @@
+id,name,contact,consultation_fee,specialty_id,is_active,max_patients_per_slot,created_at
+2,Prakhar,,3000.00,1,t,50,2026-02-09 09:59:04.862248

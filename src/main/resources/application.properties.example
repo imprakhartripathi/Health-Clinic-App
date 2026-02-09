@@ -1,0 +1,5 @@
+spring.application.name=Health Clinic App
+spring.datasource.url=jdbc:postgresql://localhost:5432/health_clinic
+spring.datasource.username=*********
+spring.datasource.password=*********
+spring.datasource.driver-class-name=org.postgresql.Driver
